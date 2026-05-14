@@ -1,0 +1,16 @@
+{
+  "name": "demo01",
+  "version": "1.0.0",
+  "description": "A Node.js email scheduler that generates short daily emails with OpenAI and sends them via Gmail SMTP every two hours.",
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "main": "PlaningAgent.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "openai": "^6.37.0"
+  }
+}
